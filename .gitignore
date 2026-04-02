@@ -8,6 +8,9 @@ captures/
 .externalNativeBuild/
 .cxx/
 
+# logs / memory dumps
+*.hprof
+
 # Python
 venv/
 __pycache__/
