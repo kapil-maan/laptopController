@@ -1,0 +1,19 @@
+# Android
+.gradle/
+.idea/
+local.properties
+build/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# OS
+.DS_Store
+Thumbs.db

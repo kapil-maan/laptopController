@@ -1,0 +1,26 @@
+# Core server
+fastapi
+uvicorn[standard]
+python-multipart
+websockets
+
+# Input control
+pyautogui
+Pillow
+
+# System info
+psutil
+
+# Screen capture (cross-platform)
+mss
+
+# Clipboard (for unicode typing)
+pyperclip
+
+# Auth
+python-jose[cryptography]
+
+# Windows-only extras (install manually on Windows):
+# pip install dxcam          # DirectX screen capture (fastest on Windows)
+# pip install pycaw comtypes # Exact volume control on Windows
+# pip install keyboard        # Low-level keyboard on Windows (run as admin)
